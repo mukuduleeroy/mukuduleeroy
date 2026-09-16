@@ -28,6 +28,8 @@ Welcome to my digital playground! I am a developer and AI enthusiast focused on 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![AI Engineering](https://img.shields.io/badge/AI_Engineering-00A67E?style=for-the-badge&logo=openai&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![scikit-image](https://img.shields.io/badge/scikit--image-111111?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
 
 **Backend, Database & Automation**
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
