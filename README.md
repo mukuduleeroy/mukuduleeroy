@@ -34,6 +34,7 @@ Welcome to my digital playground! I am a developer and AI enthusiast focused on 
 **Backend, Database & Automation**
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Software Automation](https://img.shields.io/badge/Software_Automation-0052CC?style=for-the-badge&logo=githubactions&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **Design & Digital Media**
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=black)
